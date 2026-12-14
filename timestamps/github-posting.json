@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/fanizzamarco/quantum-entropy-64-party-proof",
+  "repository_visibility_at_upload": "private",
+  "file": "Quantum-entropy-64-party-proof.pdf",
+  "size_bytes": 306386,
+  "sha256": "999fac58df62c871f0e284f359062b27283aa99a753b392fc23b040a914b540e",
+  "git_blob_sha1": "efeea608ea27611352149416578b8d58f796cead",
+  "github_activity_api": "https://api.github.com/repos/fanizzamarco/quantum-entropy-64-party-proof/activity",
+  "github_activity": {
+    "id": 54600932519,
+    "activity_type": "branch_creation",
+    "timestamp": "2026-12-14T07:29:03Z",
+    "actor": "fanizzamarco",
+    "ref": "refs/heads/main",
+    "before": "0000000000000000000000000000000000000000",
+    "after": "e3675812ba1ffcd377b25c31a8718ccca38469da"
+  }
+}
