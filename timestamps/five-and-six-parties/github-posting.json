@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/fanizzamarco/quantum-entropy-cone",
+  "repository_id": 1495969019,
+  "repository_visibility_at_upload": "public",
+  "commit_url": "https://github.com/fanizzamarco/quantum-entropy-cone/commit/933f46e0ba95588d64209f7df2feeeb4847cc5ee",
+  "files": [
+    {
+      "file": "five-party-postselection.pdf",
+      "size_bytes": 691247,
+      "sha256": "6b81dc20dc6493c0a993559d8698c0227cbd9ab64982ac945fff4623df3cb33f",
+      "git_blob_sha1": "c1393a84c27522a559fc915ab8aa409f2d65c069"
+    },
+    {
+      "file": "five-party-postselection-source.zip",
+      "size_bytes": 4136327,
+      "sha256": "497543543fdbe37ec6081a90d9f21cafd9e7a6de42334e6a6a1017b862771842",
+      "git_blob_sha1": "dfa04af67d64a939959826cd90dee0f3b6339e95"
+    }
+  ],
+  "github_activity_api": "https://api.github.com/repos/fanizzamarco/quantum-entropy-cone/activity",
+  "github_activity": {
+    "id": 54877990575,
+    "activity_type": "push",
+    "timestamp": "2026-12-15T19:10:22Z",
+    "ref": "refs/heads/main",
+    "before": "d96568e45a0aa61b67cecee6260e55473a23f215",
+    "after": "933f46e0ba95588d64209f7df2feeeb4847cc5ee",
+    "actor": "fanizzamarco"
+  }
+}
